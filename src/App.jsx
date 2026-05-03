@@ -1,4 +1,5 @@
 import profileImage from "./assets/images/profile.jpg";
+import { Card } from "./components/Card";
 
 function App() {
   return (
@@ -52,34 +53,7 @@ function App() {
           <h3 className="section-title">Projetos</h3>
 
           <div className="card-conteiner">
-            <a
-              href="https://github.com/ErickWeberDev/Ja-foi"
-              className="projects-grid"
-              target="_black"
-            >
-              <div className="project-card">
-                <div>
-                  <h4>Ja-Foi</h4>
-                  <p>Uma aplicação feita para estudantes.</p>
-                  <div className="stack">
-                    Tailwind • Vite/React • TypeScript
-                  </div>
-                </div>
-              </div>
-            </a>
-            <a
-              href="https://github.com/ErickWeberDev/Ciclo-de-estudos"
-              className="projects-grid"
-              target="_black"
-            >
-              <div className="project-card">
-                <div>
-                  <h4>Ciclo-de-estudos</h4>
-                  <p>Gerencie seus estudos.</p>
-                  <div className="stack">HTML • CSS • JS</div>
-                </div>
-              </div>
-            </a>
+            <Card />
           </div>
         </div>
       </section>
